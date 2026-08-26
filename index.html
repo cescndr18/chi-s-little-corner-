@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>chi's little corner ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Gaegu:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================================================
+           🌷 CHI'S KAWAII CORNER
+           light teal + butter yellow + tiger orange
+           NO BOWS. ONLY TIGERS.
+           ========================================================= */
+
+        :root {
+            --mint: #c9f7ee;
+            --mint-light: #edfffb;
+            --mint-dark: #62cfc0;
+
+            --yellow: #fff2a6;
+            --yellow-light: #fff9d9;
+
+            --orange: #f4a261;
+            --orange-light: #ffd1a8;
+
+            --pink: #ffdce8;
+            --pink-dark: #ef9fbb;
+
+            --cream: #fffdf4;
+
+            --green: #397c76;
+            --dark: #315c58;
+
+            --white: #ffffff;
+
+            --shadow:
+                0 8px 0 rgba(49, 92, 88, 0.08),
+                0 15px 35px rgba(98, 207, 192, 0.15);
+
+            --cute-radius: 28px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background:
+                radial-gradient(circle at 10% 10%, #fff4b8 0 4%, transparent 20%),
+                radial-gradient(circle at 90% 15%, #c5f6ed 0 5%, transparent 23%),
+                radial-gradient(circle at 80% 80%, #ffe1ec 0 4%, transparent 20%),
+                var(--mint-light);
+
+            color: var(--dark);
+
+            font-family: "Quicksand", sans-serif;
+
+            overflow-x: hidden;
+        }
+
+
+        /* =========================================================
+           🌟 FLOATING DECORATIONS
+           ========================================================= */
+
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: -1;
+            color: var(--orange);
+            animation: sparkleFloat 5s ease-in-out infinite;
+        }
+
+        .sparkle:nth-child(1) {
+            top: 18%;
+            left: 7%;
+            font-size: 25px;
+        }
+
+        .sparkle:nth-child(2) {
+            top: 70%;
+            right: 8%;
+            font-size: 20px;
+            animation-delay: 1s;
+        }
+
+        .sparkle:nth-child(3) {
+            top: 42%;
+            left: 92%;
+            font-size: 15px;
+            animation-delay: 2s;
+        }
+
+        @keyframes sparkleFloat {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: .5;
+            }
+
+            50% {
+                transform: translateY(-18px) rotate(20deg);
+                opacity: 1;
+            }
+        }
+
+
+        /* =========================================================
+           🐾 PAW PRINTS
+           ========================================================= */
+
+        .paw {
+            position: fixed;
+            pointer-events: none;
+            opacity: .12;
+            z-index: -1;
+            color: var(--orange);
+            font-size: 25px;
+        }
+
+        .paw.one {
+            left: 3%;
+            top: 35%;
+            transform: rotate(-25deg);
+        }
+
+        .paw.two {
+            right: 3%;
+            top: 55%;
+            transform: rotate(20deg);
+        }
+
+
+        /* =========================================================
+           💌 NAVBAR
+           ========================================================= */
+
+        .navbar {
+            position: fixed;
+            z-index: 100;
+
+            top: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+
+            width: min(92%, 950px);
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 12px 15px 12px 20px;
+
+            background: rgba(255,255,255,.82);
+
+            border: 3px solid white;
+
+            border-radius: 999px;
+
+            box-shadow:
+                0 7px 0 rgba(98,207,192,.18),
+                0 15px 35px rgba(98,207,192,.13);
+
+            backdrop-filter: blur(15px);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+
+            font-family: "Fredoka", sans-serif;
+            font-weight: 700;
+            color: var(--green);
+        }
+
+        .logo-icon {
+            width: 37px;
+            height: 37px;
+
+            display: grid;
+            place-items: center;
+
+            background: var(--yellow);
+
+            border: 2px solid #f0dc79;
+
+            border-radius: 50%;
+
+            transform: rotate(-6deg);
+
+            box-shadow: 0 4px 0 #e7d26c;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 5px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--green);
+
+            font-size: 12px;
+            font-weight: 700;
+
+            padding: 9px 14px;
+
+            border-radius: 999px;
+
+            transition: .25s ease;
+        }
+
+        .nav-links a:hover {
+            background: var(--mint);
+            transform: translateY(-2px) rotate(-2deg);
+        }
+
+
+        /* =========================================================
+           🌈 PAGE
+           ========================================================= */
+
+        .container {
+            width: min(1050px, 90%);
+            margin: auto;
+        }
+
+        section {
+            padding: 110px 0;
+        }
+
+
+        /* =========================================================
+           🐯 HERO
+           ========================================================= */
+
+        .hero {
+            min-height: 100vh;
+
+            display: grid;
+            place-items: center;
+
+            padding-top: 150px;
+        }
+
+        .hero-grid {
+            width: 100%;
+
+            display: grid;
+
+            grid-template-columns: 1.1fr .9fr;
+
+            align-items: center;
+
+            gap: 55px;
+        }
+
+        .tiny-label {
+            display: inline-block;
+
+            background: white;
+
+            padding: 8px 14px;
+
+            border-radius: 999px;
+
+            border: 2px solid var(--mint);
+
+            color: var(--green);
+
+            font-family: "Gaegu", cursive;
+            font-size: 18px;
+
+            transform: rotate(-2deg);
+
+            box-shadow: 0 4px 0 rgba(98,207,192,.18);
+        }
+
+        .hero h1 {
+            font-family: "Fredoka", sans-serif;
+
+            font-size: clamp(4rem, 11vw, 8rem);
+
+            line-height: .9;
+
+            letter-spacing: -5px;
+
+            color: var(--green);
+
+            margin-top: 22px;
+        }
+
+        .hero h1 span {
+            color: var(--orange);
+        }
+
+        .hero-kaomoji {
+            font-family: "Gaegu", cursive;
+
+            color: var(--pink-dark);
+
+            font-size: 25px;
+
+            margin: 15px 0;
+        }
+
+        .hero-text {
+            max-width: 530px;
+
+            color: #62827e;
+
+            line-height: 1.8;
+
+            font-size: 15px;
+        }
+
+        .hero-text strong {
+            color: var(--orange);
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+
+            margin-top: 25px;
+
+            flex-wrap: wrap;
+        }
+
+        .cute-button {
+            text-decoration: none;
+
+            padding: 13px 20px;
+
+            border-radius: 999px;
+
+            font-weight: 700;
+            font-size: 12px;
+
+            transition: .25s ease;
+
+            border: 3px solid white;
+
+            box-shadow: 0 5px 0 rgba(49,92,88,.1);
+        }
+
+        .cute-button:hover {
+            transform: translateY(-4px) rotate(-2deg);
+        }
+
+        .button-teal {
+            background: var(--mint);
+            color: var(--green);
+        }
+
+        .button-yellow {
+            background: var(--yellow);
+            color: #826b24;
+        }
+
+
+        /* =========================================================
+           🐯 TIGER STICKER
+           ========================================================= */
+
+        .tiger-zone {
+            position: relative;
+
+            min-height: 470px;
+
+            display: grid;
+            place-items: center;
+        }
+
+        .tiger-circle {
+            width: 370px;
+            height: 370px;
+
+            background:
+                radial-gradient(
+                    circle at 30% 25%,
+                    white 0 4%,
+                    transparent 4.5%
+                ),
+                var(--mint);
+
+            border-radius: 48% 52% 55% 45%;
+
+            border: 5px solid white;
+
+            box-shadow:
+                0 9px 0 var(--mint-dark),
+                0 20px 45px rgba(98,207,192,.2);
+
+            display: grid;
+            place-items: center;
+
+            transform: rotate(4deg);
+
+            animation: squish 4s ease-in-out infinite;
+        }
+
+        @keyframes squish {
+            0%, 100% {
+                border-radius: 48% 52% 55% 45%;
+                transform: rotate(4deg) translateY(0);
+            }
+
+            50% {
+                border-radius: 55% 45% 47% 53%;
+                transform: rotate(-3deg) translateY(-8px);
+            }
+        }
+
+        .tiger {
+            font-size: 155px;
+
+            filter:
+                drop-shadow(7px 8px 0 rgba(244,162,97,.3));
+
+            animation: tigerBounce 2.5s ease-in-out infinite;
+        }
+
+        @keyframes tigerBounce {
+            0%, 100% {
+                transform: translateY(0) rotate(-2deg);
+            }
+
+            50% {
+                transform: translateY(-12px) rotate(3deg);
+            }
+        }
+
+        .sticker {
+            position: absolute;
+
+            background: var(--yellow);
+
+            border: 3px solid white;
+
+            border-radius: 18px;
+
+            padding: 10px 15px;
+
+            font-family: "Fredoka", sans-serif;
+
+            font-size: 13px;
+
+            color: #806d24;
+
+            box-shadow: 0 5px 0 #e8d775;
+
+            transform: rotate(-7deg);
+        }
+
+        .sticker.top {
+            top: 50px;
+            right: 5px;
+        }
+
+        .sticker.bottom {
+            bottom: 65px;
+            left: 10px;
+
+            background: var(--pink);
+
+            color: #a95e7b;
+
+            box-shadow: 0 5px 0 #e9b5c8;
+
+            transform: rotate(5deg);
+        }
+
+
+        /* =========================================================
+           🌷 SECTION TITLES
+           ========================================================= */
+
+        .section-heading {
+            text-align: center;
+
+            margin-bottom: 45px;
+        }
+
+        .section-heading .mini {
+            font-family: "Gaegu", cursive;
+
+            color: var(--pink-dark);
+
+            font-size: 22px;
+        }
+
+        .section-heading h2 {
+            font-family: "Fredoka", sans-serif;
+
+            font-size: clamp(2.7rem, 6vw, 5rem);
+
+            color: var(--green);
+
+            letter-spacing: -2px;
+
+            margin-top: 5px;
+        }
+
+        .section-heading p {
+            margin-top: 8px;
+
+            color: #73908c;
+
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           🍬 INTEREST CARDS
+           ========================================================= */
+
+        .interest-grid {
+            display: grid;
+
+            grid-template-columns: repeat(5, 1fr);
+
+            gap: 14px;
+        }
+
+        .interest {
+            min-height: 190px;
+
+            padding: 20px;
+
+            background: white;
+
+            border: 3px solid white;
+
+            border-radius: var(--cute-radius);
+
+            box-shadow: var(--shadow);
+
+            transition: .3s cubic-bezier(.2,.8,.2,1);
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .interest:nth-child(1) {
+            background: #faffdf;
+        }
+
+        .interest:nth-child(2) {
+            background: #fff0f5;
+        }
+
+        .interest:nth-child(3) {
+            background: #eafffa;
+        }
+
+        .interest:nth-child(4) {
+            background: #fff8d8;
+        }
+
+        .interest:nth-child(5) {
+            background: #e9f8ff;
+        }
+
+        .interest:hover {
+            transform:
+                translateY(-9px)
+                rotate(-2deg)
+                scale(1.03);
+        }
+
+        .interest-icon {
+            font-size: 36px;
+
+            display: inline-block;
+
+            margin-bottom: 35px;
+
+            transition: .3s;
+        }
+
+        .interest:hover .interest-icon {
+            transform: scale(1.2) rotate(8deg);
+        }
+
+        .interest h3 {
+            font-family: "Fredoka", sans-serif;
+
+            color: var(--green);
+
+            font-size: 19px;
+        }
+
+        .interest p {
+            color: #76918e;
+
+            font-size: 10px;
+
+            line-height: 1.5;
+
+            margin-top: 5px;
+        }
+
+
+        /* =========================================================
+           💛 UST MESSAGE
+           ========================================================= */
+
+        .ust-card {
+            position: relative;
+
+            background: var(--yellow);
+
+            border: 4px solid white;
+
+            border-radius: 35px;
+
+            padding: 55px;
+
+            box-shadow:
+                0 9px 0 #e5d171,
+                0 20px 45px rgba(229,209,113,.2);
+
+            overflow: hidden;
+
+            text-align: center;
+        }
+
+        .ust-card::before {
+            content: "✦";
+
+            position: absolute;
+
+            top: 20px;
+            left: 35px;
+
+            font-size: 28px;
+
+            color: var(--orange);
+        }
+
+        .ust-card::after {
+            content: "✦";
+
+            position: absolute;
+
+            bottom: 20px;
+            right: 35px;
+
+            font-size: 25px;
+
+            color: var(--orange);
+        }
+
+        .ust-small {
+            font-family: "Gaegu", cursive;
+
+            font-size: 25px;
+
+            color: #9c7e20;
+        }
+
+        .ust-card h2 {
+            font-family: "Fredoka", sans-serif;
+
+            font-size: clamp(4rem, 10vw, 8rem);
+
+            color: var(--green);
+
+            line-height: .8;
+
+            margin: 18px 0;
+
+            letter-spacing: -5px;
+        }
+
+        .ust-card .hashtags {
+            font-family: "Gaegu", cursive;
+
+            font-size: 27px;
+
+            color: #9c7e20;
+        }
+
+        .tegeden {
+            margin-top: 18px;
+
+            color: var(--orange);
+
+            font-family: "Fredoka", sans-serif;
+
+            font-size: 17px;
+        }
+
+
+        /* =========================================================
+           🐯 STARTER PACK
+           ========================================================= */
+
+        .starter-title {
+            text-align: center;
+
+            font-family: "Fredoka", sans-serif;
+
+            color: var(--green);
+
+            font-size: 28px;
+
+            margin: 45px 0 20px;
+        }
+
+        .starter-pack {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 15px;
+        }
+
+        .starter {
+            background: white;
+
+            border: 3px solid var(--mint);
+
+            border-radius: 25px;
+
+            padding: 25px;
+
+            box-shadow: 0 7px 0 rgba(98,207,192,.2);
+
+            transition: .25s;
+        }
+
+        .starter:hover {
+            transform: translateY(-6px) rotate(1deg);
+        }
+
+        .starter .number {
+            color: var(--mint-dark);
+
+            font-family: "Gaegu", cursive;
+
+            font-size: 19px;
+        }
+
+        .starter h3 {
+            margin-top: 25px;
+
+            color: var(--green);
+
+            font-family: "Fredoka", sans-serif;
+
+            font-size: 22px;
+        }
+
+        .starter p {
+            color: #79928f;
+
+            font-size: 11px;
+
+            margin-top: 5px;
+        }
+
+
+        /* =========================================================
+           🎧 MUSIC PLAYER
+           ========================================================= */
+
+        .music-player {
+            background: white;
+
+            border: 4px solid var(--mint);
+
+            border-radius: 35px;
+
+            padding: 25px;
+
+            box-shadow: var(--shadow);
+
+            display: grid;
+
+            grid-template-columns: 230px 1fr;
+
+            gap: 30px;
+        }
+
+        .album {
+            height: 230px;
+
+            border-radius: 28px;
+
+            background:
+                radial-gradient(
+                    circle,
+                    var(--yellow) 0 9%,
+                    transparent 10%
+                ),
+                repeating-radial-gradient(
+                    circle,
+                    rgba(255,255,255,.15) 0 2px,
+                    transparent 2px 13px
+                ),
+                var(--mint-dark);
+
+            display: grid;
+
+            place-items: center;
+
+            border: 4px solid white;
+
+            box-shadow: 0 7px 0 #8bd7cd;
+        }
+
+        .album span {
+            font-size: 65px;
+
+            background: white;
+
+            width: 100px;
+            height: 100px;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 50%;
+
+            box-shadow: 0 5px 0 rgba(49,92,88,.1);
+        }
+
+        .music-info {
+            padding: 10px 5px;
+        }
+
+        .now {
+            font-family: "Gaegu", cursive;
+
+            color: var(--pink-dark);
+
+            font-size: 21px;
+        }
+
+        .music-info h2 {
+            font-family: "Fredoka", sans-serif;
+
+            color: var(--green);
+
+            font-size: clamp(3rem, 6vw, 5rem);
+
+            line-height: .9;
+
+            margin-top: 5px;
+        }
+
+        .artist {
+            color: var(--orange);
+
+            font-weight: 700;
+
+            margin-top: 8px;
+        }
+
+        .lyrics {
+            margin-top: 22px;
+
+            padding: 20px;
+
+            border-radius: 22px;
+
+            background: var(--mint-light);
+
+            border: 2px dashed var(--mint-dark);
+
+            color: #557975;
+
+            font-family: "Gaegu", cursive;
+
+            font-size: 19px;
+
+            line-height: 1.6;
+
+            max-height: 220px;
+
+            overflow-y: auto;
+        }
+
+
+        /* =========================================================
+           📖 LITTLE CHI CARD
+           ========================================================= */
+
+        .about-me {
+            margin-top: 35px;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 18px;
+        }
+
+        .cute-note {
+            background: var(--pink);
+
+            border: 3px solid white;
+
+            border-radius: 27px;
+
+            padding: 30px;
+
+            box-shadow:
+                0 7px 0 #edbed0,
+                0 15px 30px rgba(239,159,187,.15);
+
+            transform: rotate(-1deg);
+        }
+
+        .cute-note:nth-child(2) {
+            background: var(--mint);
+
+            box-shadow:
+                0 7px 0 #9bddd3,
+                0 15px 30px rgba(98,207,192,.15);
+
+            transform: rotate(1deg);
+        }
+
+        .cute-note h3 {
+            font-family: "Fredoka", sans-serif;
+
+            color: var(--green);
+
+            font-size: 25px;
+        }
+
+        .cute-note p {
+            font-family: "Gaegu", cursive;
+
+            font-size: 21px;
+
+            color: #637d79;
+
+            margin-top: 10px;
+
+            line-height: 1.5;
+        }
+
+
+        /* =========================================================
+           💕 FINAL MESSAGE
+           ========================================================= */
+
+        .final {
+            text-align: center;
+
+            padding: 130px 20px;
+        }
+
+        .final .kaomoji {
+            font-family: "Gaegu", cursive;
+
+            color: var(--pink-dark);
+
+            font-size: 25px;
+        }
+
+        .final h2 {
+            font-family: "Fredoka", sans-serif;
+
+            color: var(--green);
+
+            font-size: clamp(3rem, 7vw, 6rem);
+
+            letter-spacing: -3px;
+
+            margin-top: 10px;
+        }
+
+        .final p {
+            color: #73908c;
+
+            margin-top: 12px;
+        }
+
+
+        /* =========================================================
+           🌱 FOOTER
+           ========================================================= */
+
+        footer {
+            width: min(1050px, 90%);
+
+            margin: auto;
+
+            padding: 30px 0 50px;
+
+            border-top: 2px dashed var(--mint-dark);
+
+            display: flex;
+
+            justify-content: space-between;
+
+            color: #78938f;
+
+            font-family: "Gaegu", cursive;
+
+            font-size: 18px;
+        }
+
+
+        /* =========================================================
+           ✨ SCROLL REVEAL
+           ========================================================= */
+
+        .reveal {
+            opacity: 0;
+
+            transform: translateY(25px) scale(.98);
+
+            transition:
+                opacity .7s ease,
+                transform .7s cubic-bezier(.2,.8,.2,1);
+        }
+
+        .reveal.show {
+            opacity: 1;
+
+            transform: translateY(0) scale(1);
+        }
+
+
+        /* =========================================================
+           📱 MOBILE
+           ========================================================= */
+
+        @media (max-width: 800px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 130px;
+            }
+
+            .tiger-zone {
+                min-height: 400px;
+            }
+
+            .tiger-circle {
+                width: 300px;
+                height: 300px;
+            }
+
+            .tiger {
+                font-size: 120px;
+            }
+
+            .interest-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .starter-pack {
+                grid-template-columns: 1fr;
+            }
+
+            .music-player {
+                grid-template-columns: 1fr;
+            }
+
+            .album {
+                height: 240px;
+            }
+
+            .about-me {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 500px) {
+
+            .hero h1 {
+                font-size: 5rem;
+            }
+
+            .interest-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ust-card {
+                padding: 40px 20px;
+            }
+
+            .ust-card h2 {
+                font-size: 4rem;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- ✨ tiny floating decorations -->
+
+    <div class="sparkle">✦</div>
+    <div class="sparkle">✧</div>
+    <div class="sparkle">⋆</div>
+
+    <div class="paw one">🐾</div>
+    <div class="paw two">🐾</div>
+
+
+    <!-- =========================================================
+         💌 NAVIGATION
+         ========================================================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🐯
+            </div>
+
+            chi's corner ♡
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#about">about ✿</a>
+            </li>
+
+            <li>
+                <a href="#ust">ust 🐯</a>
+            </li>
+
+            <li>
+                <a href="#music">music ♫</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <main class="container">
+
+
+        <!-- =====================================================
+             🩵 HERO
+             ===================================================== -->
+
+        <section class="hero">
+
+            <div class="hero-grid">
+
+                <div class="reveal">
+
+                    <span class="tiny-label">
+                        ♡ welcome to my tiny corner ♡
+                    </span>
+
+                    <h1>
+                        hi, i'm<br>
+                        c<span>hi</span>!
+                    </h1>
+
+                    <div class="hero-kaomoji">
+                        ૮ ˶ᵔ ᵕ ᵔ˶ ა ♡
+                    </div>
+
+                    <p class="hero-text">
+
+                        hiiii!! i'm <strong>Chi</strong> ♡
+                        i'm 15 and i like reading, writing,
+                        music, photography, and—
+
+                        <strong>TIGERS.</strong> 🐯
+
+                        <br><br>
+
+                        this is basically my little digital
+                        scrapbook where all my favorite things
+                        live together hehe.
+
+                    </p>
+
+                    <div class="buttons">
+
+                        <a
+                            class="cute-button button-teal"
+                            href="#about"
+                        >
+                            explore my stuff ✿
+                        </a>
+
+                        <a
+                            class="cute-button button-yellow"
+                            href="#music"
+                        >
+                            play my song ♫
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 🐯 TIGER -->
+
+                <div class="tiger-zone reveal">
+
+                    <div class="sticker top">
+                        TIGER MODE ON!!
+                    </div>
+
+                    <div class="tiger-circle">
+
+                        <div class="tiger">
+                            🐯
+                        </div>
+
+                    </div>
+
+                    <div class="sticker bottom">
+                        horanghae!! ♡
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             🌷 ABOUT
+             ===================================================== -->
+
+        <section id="about">
+
+            <div class="section-heading reveal">
+
+                <div class="mini">
+                    ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა little things about me
+                </div>
+
+                <h2>
+                    things i ♡
+                </h2>
+
+                <p>
+                    aka things that occupy 98% of my brain
+                </p>
+
+            </div>
+
+
+            <div class="interest-grid">
+
+                <article class="interest reveal">
+
+                    <div class="interest-icon">
+                        📚
+                    </div>
+
+                    <div>
+                        <h3>reading</h3>
+
+                        <p>
+                            fictional people are
+                            basically my friends now.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="interest reveal">
+
+                    <div class="interest-icon">
+                        ✏️
+                    </div>
+
+                    <div>
+                        <h3>writing</h3>
+
+                        <p>
+                            making little worlds
+                            out of random thoughts.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="interest reveal">
+
+                    <div class="interest-icon">
+                        🎧
+                    </div>
+
+                    <div>
+                        <h3>music</h3>
+
+                        <p>
+                            one song can change
+                            my entire personality.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="interest reveal">
+
+                    <div class="interest-icon">
+                        📷
+                    </div>
+
+                    <div>
+                        <h3>photog</h3>
+
+                        <p>
+                            collecting tiny moments
+                            before they disappear.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="interest reveal">
+
+                    <div class="interest-icon">
+                        🐯
+                    </div>
+
+                    <div>
+                        <h3>tigers</h3>
+
+                        <p>
+                            no explanation necessary.
+                            they're tigers.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- cute notes -->
+
+            <div class="about-me">
+
+                <div class="cute-note reveal">
+
+                    <h3>
+                        ♡ current status
+                    </h3>
+
+                    <p>
+                        crying while cramming,
+                        listening to music, crying.. did I mention
+                        crying?
+                    </p>
+
+                </div>
+
+
+                <div class="cute-note reveal">
+
+                    <h3>
+                        ✦ important information
+                    </h3>
+
+                    <p>
+                        i like tigers if it wasn't obvious enough
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             💛 UST
+             ===================================================== -->
+
+        <section id="ust">
+
+            <div class="section-heading reveal">
+
+                <div class="mini">
+                    ☆ thomasian transmission ☆
+                </div>
+
+                <h2>
+                    UST corner 🐯
+                </h2>
+
+                <p>
+                    school mode has been activated...
+                </p>
+
+            </div>
+
+
+            <div class="ust-card reveal">
+
+                <div class="ust-small">
+                    ✦ official tiny message ✦
+                </div>
+
+                <h2>
+                    Go Uste!
+                </h2>
+
+                <div class="hashtags">
+                    #Thomasian &nbsp; o &nbsp; #Tocino ?
+                </div>
+
+                <div class="tegeden">
+                    tegeden tegeden ♡
+                </div>
+
+            </div>
+
+
+            <h3 class="starter-title reveal">
+                🐯 UST starter pack 🐯
+            </h3>
+
+
+            <div class="starter-pack">
+
+                <article class="starter reveal">
+
+                    <div class="number">
+                        01 / essential
+                    </div>
+
+                    <h3>
+                        🐯 tiger everything
+                    </h3>
+
+                    <p>
+                        tiger here. tiger there.
+                        tiger everywhere.
+                    </p>
+
+                </article>
+
+
+                <article class="starter reveal">
+
+                    <div class="number">
+                        02 / energy
+                    </div>
+
+                    <h3>
+                        🐯 tiger spirit
+                    </h3>
+
+                    <p>
+                        maximum tiger energy
+                        has been detected.
+                    </p>
+
+                </article>
+
+
+                <article class="starter reveal">
+
+                    <div class="number">
+                        03 / final form
+                    </div>
+
+                    <h3>
+                        HORANGHAE
+                    </h3>
+
+                    <p>
+                        the tiger agenda
+                        remains undefeated.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             🎧 MUSIC
+             ===================================================== -->
+
+        <section id="music">
+
+            <div class="section-heading reveal">
+
+                <div class="mini">
+                    ♫ tiny little soundtrack ♫
+                </div>
+
+                <h2>
+                    currently playing
+                </h2>
+
+                <p>
+                    emotional support song of the moment
+                </p>
+
+            </div>
+
+
+            <div class="music-player reveal">
+
+                <div class="album">
+
+                    <span>
+                        🎧
+                    </span>
+
+                </div>
+
+
+                <div class="music-info">
+
+                    <div class="now">
+                        ♡ now playing ♡
+                    </div>
+
+                    <h2>
+                        ripples
+                    </h2>
+
+                    <div class="artist">
+                        beabadoobee
+                    </div>
+
+
+                    <div class="lyrics">
+
+                        feels too late right now
+
+                        <br>
+
+                        ive been holding back cuz im afraid
+                        that im too loud
+
+                        <br>
+
+                        6 feet underground
+
+                        <br>
+
+                        i feel alone again
+
+                        <br>
+
+                        stuck between my friends
+
+                        <br>
+
+                        i guess ill figure my way through them
+
+                        <br>
+
+                        not sure how id do it
+
+                        <br>
+
+                        but im sure now
+
+                        <br>
+
+                        the people would listen
+
+                        <br>
+
+                        as the water glistens
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             🌸 FINAL
+             ===================================================== -->
+
+        <section class="final reveal">
+
+            <div class="kaomoji">
+                (˶˃ ᵕ ˂˶) .ᐟ.ᐟ
+            </div>
+
+            <h2>
+                thanks for visiting!!
+            </h2>
+
+            <p>
+                come back soon okay? ♡ 🐯
+            </p>
+
+            <div class="kaomoji" style="margin-top:20px;">
+                🐾 ✦ ♡ ✦ 🐾
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         🌱 FOOTER
+         ========================================================= -->
+
+    <footer>
+
+        <span>
+            made with ♡ by chi
+        </span>
+
+        <span>
+            🐯 horanghae forever
+        </span>
+
+        <span>
+            follow me on ig @cescndr
+        </span>
+
+    </footer>
+
+
+
+    <!-- =========================================================
+         ✨ JAVASCRIPT
+         ========================================================= -->
+
+    <script>
+
+        /* ---------------------------------------------------------
+           🌷 SCROLL REVEAL
+           --------------------------------------------------------- */
+
+        const reveal =
+            document.querySelectorAll(".reveal");
+
+        const observer =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("show");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+
+                {
+                    threshold: 0.12
+                }
+            );
+
+        reveal.forEach(element => {
+            observer.observe(element);
+        });
+
+
+
+        /* ---------------------------------------------------------
+           🐾 CUTE MOUSE TRAIL
+           --------------------------------------------------------- */
+
+        const trailSymbols = [
+            "✦",
+            "♡",
+            "✧",
+            "·",
+            "🐾"
+        ];
+
+        let trailIndex = 0;
+
+        document.addEventListener("mousemove", event => {
+
+            if (Math.random() > .75) {
+
+                const little =
+                    document.createElement("span");
+
+                little.innerText =
+                    trailSymbols[trailIndex];
+
+                trailIndex =
+                    (trailIndex + 1) %
+                    trailSymbols.length;
+
+                little.style.position = "fixed";
+                little.style.left = event.clientX + "px";
+                little.style.top = event.clientY + "px";
+
+                little.style.pointerEvents = "none";
+                little.style.zIndex = "9999";
+
+                little.style.color =
+                    Math.random() > .5
+                        ? "#f4a261"
+                        : "#ef9fbb";
+
+                little.style.fontSize =
+                    (Math.random() * 10 + 10) + "px";
+
+                little.style.animation =
+                    "trailPop .8s ease forwards";
+
+                document.body.appendChild(little);
+
+                setTimeout(() => {
+                    little.remove();
+                }, 800);
+
+            }
+
+        });
+
+
+        /* ---------------------------------------------------------
+           ✨ TRAIL ANIMATION
+           --------------------------------------------------------- */
+
+        const style =
+            document.createElement("style");
+
+        style.innerHTML = `
+
+            @keyframes trailPop {
+
+                0% {
+                    opacity: 1;
+                    transform:
+                        translate(-50%, -50%)
+                        scale(.5)
+                        rotate(0deg);
+                }
+
+                100% {
+                    opacity: 0;
+                    transform:
+                        translate(
+                            -50%,
+                            -110%
+                        )
+                        scale(1.4)
+                        rotate(25deg);
+                }
+
+            }
+
+        `;
+
+        document.head.appendChild(style);
+
+
+
+        /* ---------------------------------------------------------
+           🐯 TIGER CLICK
+           --------------------------------------------------------- */
+
+        const tiger =
+            document.querySelector(".tiger");
+
+        tiger.addEventListener("click", () => {
+
+            tiger.style.transform =
+                "scale(1.3) rotate(10deg)";
+
+            setTimeout(() => {
+
+                tiger.style.transform =
+                    "";
+
+            }, 350);
+
+        });
+
+
+
+        /* ---------------------------------------------------------
+           💻 TAB TITLE
+           --------------------------------------------------------- */
+
+        const titles = [
+            "chi's little corner ♡",
+            "🐯 tiger mode!",
+            "📚 chi is reading...",
+            "🎧 chi is listening...",
+            "✦ horanghae ✦",
+            "♡ hello again!!"
+        ];
+
+        let titleIndex = 0;
+
+        setInterval(() => {
+
+            document.title =
+                titles[titleIndex];
+
+            titleIndex =
+                (titleIndex + 1) %
+                titles.length;
+
+        }, 2500);
+
+
+
+        /* ---------------------------------------------------------
+           🐾 CONSOLE EASTER EGG
+           --------------------------------------------------------- */
+
+        console.log(`
+        ╭──────────────────────────╮
+        │       ♡ CHI.EXE ♡        │
+        ├──────────────────────────┤
+        │                           │
+        │  📚 reading      ✓        │
+        │  ✏️ writing      ✓        │
+        │  🎧 music        ✓        │
+        │  📷 photog       ✓        │
+        │  🐯 tigers       ✓✓✓      │
+        │                           │
+        │       HORANGHAE!! 🐯      │
+        │                           │
+        ╰──────────────────────────╯
+        `);
+
+    </script>
+
+</body>
+</html>
